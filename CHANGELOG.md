@@ -2,6 +2,13 @@
 
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.8](https://github.com/xyzzylabs/setup-zig/compare/v1.0.7...v1.0.8) (2026-12-02)
+
+
+### Fixed
+
+* **deps:** bump fast-xml-parser from 5.12.0 to 5.12.1 ([#49](https://github.com/xyzzylabs/setup-zig/issues/49)) ([18c86d1](https://github.com/xyzzylabs/setup-zig/commit/18c86d1f9a6fa56681876cb5bbe583421d238f27))
+
 ## [1.0.7](https://github.com/xyzzylabs/setup-zig/compare/v1.0.6...v1.0.7) (2026-11-12)
 
 
