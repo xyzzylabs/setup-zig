@@ -1,7 +1,10 @@
 name: pr-title
 
+# GitHub blocks `pull_request_target` on public repositories by default. This
+# check only reads the PR title, so the unprivileged event is enough, including
+# for forks and Dependabot.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened, synchronize]
 
 permissions:
@@ -13,7 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       pull-requests: read
-      statuses: write
     steps:
       - name: Harden runner
         uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
