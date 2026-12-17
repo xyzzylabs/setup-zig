@@ -2,6 +2,13 @@
 
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.9](https://github.com/xyzzylabs/setup-zig/compare/v1.0.8...v1.0.9) (2026-12-17)
+
+
+### Fixed
+
+* **deps:** bump semver from 7.8.5 to 7.8.6 ([#55](https://github.com/xyzzylabs/setup-zig/issues/55)) ([79e8b36](https://github.com/xyzzylabs/setup-zig/commit/79e8b362f8980d91f15ed46e5a8e1313802df483))
+
 ## [1.0.8](https://github.com/xyzzylabs/setup-zig/compare/v1.0.7...v1.0.8) (2026-12-02)
 
 
